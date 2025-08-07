@@ -1,0 +1,113 @@
+:root {
+  --gradient: linear-gradient(0deg,
+      rgba(200, 73, 0, 0.73) 0%,
+      #d58214 100%);
+  --dark: #046c2f;
+  --grey: #b1bacb;
+  --grey-border: rgba(210, 210, 210, 0.75);
+  --grey-light: #eeeeee;
+  --grey-dark: $405175;
+  --blue: #dd6306;
+  --green: #00d8a7;
+  --white: #ffffff;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  font-family: 'Segoe UI';
+
+
+}
+
+h2 {
+  margin: 5px;
+}
+
+.stopwatch {
+  color: rgb(116, 116, 230);
+  margin-top: 40px;
+  text-align: center;
+  width: 80vw;
+  max-width: 400px;
+  padding: 1%;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 255, 0.2), 0px 6px 20px 10px rgba(0, 25, 253, 0.2);
+}
+
+#showtime {
+  font-size: xx-large;
+  padding: 4px;
+}
+
+button {
+  border: none;
+  background: linear-gradient(180deg, rgb(96, 96, 246), rgb(116, 116, 230));
+  border-radius: 10px;
+  width: 20%;
+  padding: 0px;
+  font-size: medium;
+  color: white;
+  height: 28px;
+}
+
+#time {
+  font-size: 50px;
+  background: linear-gradient(180deg, rgb(200, 200, 250), rgb(100, 100, 255));
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+#date {
+  background: linear-gradient(180deg, rgb(96, 96, 246), rgb(116, 116, 230));
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+
+.clock-container {
+  text-align: center;
+  width: 80vw;
+  max-width: 400px;
+  padding: 1%;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 255, 0.2), 0px 6px 20px 10px rgba(0, 25, 253, 0.2);
+}
+
+
+.timezone {
+  height: 40px;
+  border-radius: 4px 4px 20px 20px;
+  background: linear-gradient(180deg, rgb(96, 96, 246), rgb(116, 116, 230));
+  display: flex;
+  justify-content: space-around;
+  align-items: center
+}
+
+.zones {
+  color: white;
+  height: 70%;
+  text-align: center;
+  cursor: pointer;
+}
+
+.alarm {
+  color: rgb(116, 116, 230);
+  margin-top: 40px;
+  text-align: center;
+  width: 80vw;
+  max-width: 400px;
+  padding: 1%;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 255, 0.2), 0px 6px 20px 10px rgba(0, 25, 253, 0.2);
+}
+
+input[type="time"] {
+  border: none;
+}
+
+input[type="time"]:focus-within {
+  border: none;
+}

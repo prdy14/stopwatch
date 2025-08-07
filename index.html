@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Digital Clock</title>
+ <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+ <section style="display: flex; flex-direction: column; align-items: center; margin-top: 60px;">
+  <div class="clock-container">
+   <div id="time">
+   </div>
+   <p id="date">January 1, 2024</p>
+
+   <div class="timezone">
+    <div class="zones">Local Time</div>
+    <div class="zones">Kolkata</div>
+    <div class="zones">New York</div>
+    <div class="zones">London</div>
+    <div class="zones">Tokyo</div>
+   </div>
+
+  </div>
+
+  <div class="stopwatch">
+   <h2>Stop Watch</h2>
+   <div id="showtime">00:00:00:00</div>
+   <div class="controls">
+    <button id="start">Start</button>
+    <button id="reset">Reset</button>
+    <button id="lap">Lap</button>
+   </div>
+   <div id="lapList">
+   </div>
+  </div>
+
+ </section>
+ <script src="script.js"></script>
+</body>
+
+</html>
